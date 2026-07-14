@@ -11,7 +11,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "ioredis": "^5.4.1",
+    "ioredis": "^5.11.1",
     "fattips-database": "workspace:*",
     "fattips-solana": "workspace:*"
   },
